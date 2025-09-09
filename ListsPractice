@@ -1,0 +1,8 @@
+fruits_list = ["apple", "kiwi", "banana", "orange"]
+
+answer = input("What fruit would you like? ")
+
+if answer in fruits_list: 
+    print("Enjoy your fruit!")
+else: 
+    print("Sorry, we're out of this fruit")
